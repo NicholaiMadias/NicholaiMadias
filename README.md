@@ -14,10 +14,12 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 - Supported Microsoft 365 to Google Workspace migration work at HCLTech and Amazing Grace Home Living.
 - Spreadsheet automation skills include Google Sheets, Google Apps Script, Excel VBA and VBA macro conversion. Workspace development skills include JavaScript, HTML, CSS, Sheets sidebars and Google Workspace APIs.
 - Built a training portal for Google engineering teams and documented fixes for support and engineering teams.
+- Google Cloud Certified: Google Workspace Administrator.
 
 ## Engineering focus
 
 - **Endpoint platforms:** Workspace ONE UEM, Microsoft Intune, MECM/SCCM, Windows Autopilot, Apple Business Manager.
+- **Incident response:** P1/P2 triage, root cause analysis, ServiceNow, and production support.
 - **Identity and security:** Microsoft Entra ID, Active Directory, access controls, device compliance, endpoint security, and Zero Trust principles.
 - **Automation:** PowerShell, Python, Bash, and SQL for deployment, reporting, onboarding, and operational workflows.
 - **Web and developer systems:** Next.js, TypeScript, GitHub Actions, cloud deployment, observability, and secure integrations.
