@@ -2,7 +2,7 @@
 
 **Senior Platform Engineer | Google Workspace Migration & Automation**
 
-I have 15+ years in enterprise IT. At HCLTech, I supported endpoint and identity platforms spanning approximately 70,000 devices for Verizon. At Infosys, I supported Google Workspace identity operations for 350,000+ users and helped migrate more than 400,000 accounts from Microsoft 365.
+I have 15+ years in enterprise IT. At HCLTech, I supported endpoint and identity platforms spanning approximately 70,000 employees for Verizon. At Infosys, I supported Google Workspace identity operations for 350,000+ users and helped migrate more than 400,000 accounts from Microsoft 365.
 
 I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I manage hybrid infrastructure and build PowerShell, Python, and Copilot workflows. [Experience and education](https://nicholai.online/profile#experience)
 
