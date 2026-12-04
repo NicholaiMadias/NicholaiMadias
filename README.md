@@ -1,10 +1,10 @@
 # Nicholai Maro Madias
 
-**Senior Platform Engineer | Google Workspace Migration & Automation**
+**Senior Platform Engineer | Endpoint, Identity & Google Workspace Automation**
 
-I have 15+ years in enterprise IT. At HCLTech, I supported endpoint and identity platforms spanning approximately 70,000 employees for Verizon. At Infosys, I supported Google Workspace identity operations for 350,000+ users and helped migrate more than 400,000 accounts from Microsoft 365.
+I have 15+ years in enterprise IT, spanning endpoint engineering, identity, migration, and automation. At HCLTech, I supported Verizon's endpoint and identity platforms in an environment serving approximately 70,000 employees.
 
-I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I manage hybrid infrastructure and build PowerShell, Python, and Copilot workflows. [Experience and education](https://nicholai.online/profile#experience)
+I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I administer Google Workspace and Microsoft 365 alongside Active Directory and build workflows with Google Apps Script, Excel VBA, PowerShell, Python, and REST APIs. [Experience and education](https://nicholai.online/profile#experience)
 
 [Portfolio](https://nicholai.online) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Certification Academy](https://nicholai.online/academy) · [Endpoint Toolkit Demo](https://nicholai.online/tools/enterprise-endpoint)
 
@@ -13,7 +13,7 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 - Configured mail routing and domains at Infosys for a Microsoft 365 to Google Workspace migration spanning 400,000+ accounts.
 - Supported Microsoft 365 to Google Workspace migration work at HCLTech and Amazing Grace Home Living.
 - Spreadsheet automation skills include Google Sheets, Google Apps Script, Excel VBA and VBA macro conversion. Workspace development skills include JavaScript, HTML, CSS, Sheets sidebars and Google Workspace APIs.
-- Built a training portal for Google engineering teams and documented fixes for support and engineering teams.
+- Built an internal training portal for Gmail, Collaboration, RTC, and Admin teams and wrote technical documentation for support staff.
 
 ## Engineering focus
 
@@ -36,3 +36,4 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 ## How I work
 
 I use repeatable deployments, version-controlled automation, and automated checks to make operational changes easier to review and verify.
+
