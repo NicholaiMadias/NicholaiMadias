@@ -10,7 +10,7 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 
 ## Google Workspace, Vault and migration
 
-- Supported Google Vault administration and support, including retention, legal holds, search and exports, at Tandym Group and Infosys.
+- Administered Google Vault at Tandym Group and supported Vault at Infosys, with experience in retention, legal holds, search and exports.
 - Use GAM, Google Cloud Directory Sync (GCDS) and Apps Script to support Workspace administration and automation.
 - Configured mail routing and domains at Infosys for Microsoft 365 to Google Workspace migration work in an environment of approximately 400,000 accounts.
 - Supported Microsoft 365 to Google Workspace migration work at HCLTech and Amazing Grace Home Living.
