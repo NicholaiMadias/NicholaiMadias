@@ -1,6 +1,6 @@
 # Nicholai Maro Madias
 
-**Senior Platform Engineer | Endpoint, Identity & Google Workspace Automation**
+**Senior Platform Engineer | Google Workspace, Vault, Identity & Automation**
 
 I have 15+ years in enterprise IT, spanning endpoint engineering, identity, migration, and automation. At HCLTech, I supported Verizon's endpoint and identity platforms in an environment serving approximately 70,000 employees.
 
@@ -8,8 +8,10 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 
 [Portfolio](https://nicholai.online) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Certification Academy](https://nicholai.online/academy) · [Endpoint Toolkit Demo](https://nicholai.online/tools/enterprise-endpoint)
 
-## Google Workspace migration and automation
+## Google Workspace, Vault and migration
 
+- Supported Google Vault administration and support, including retention, legal holds, search and exports, at Tandym Group and Infosys.
+- Use GAM, Google Cloud Directory Sync (GCDS) and Apps Script to support Workspace administration and automation.
 - Configured mail routing and domains at Infosys for Microsoft 365 to Google Workspace migration work in an environment of approximately 400,000 accounts.
 - Supported Microsoft 365 to Google Workspace migration work at HCLTech and Amazing Grace Home Living.
 - Spreadsheet automation skills include Google Sheets, Google Apps Script, Excel VBA and VBA macro conversion. Workspace development skills include JavaScript, HTML, CSS, Sheets sidebars and Google Workspace APIs.
