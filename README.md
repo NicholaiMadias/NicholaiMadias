@@ -4,9 +4,9 @@
 
 I have 15+ years in enterprise IT, spanning endpoint engineering, identity, migration, and automation. At HCLTech, I supported Verizon's endpoint and identity platforms in an environment serving approximately 70,000 employees.
 
-I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I administer Google Workspace and Microsoft 365 alongside Active Directory and build workflows with Google Apps Script, Excel VBA, PowerShell, Python, and REST APIs. I use Gemini to assist with scripting, browser extension development, and technical documentation. [Experience and education](https://nicholai.online/profile#experience)
+I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I administer Google Workspace and Microsoft 365 alongside Active Directory and build workflows with Google Apps Script, Excel VBA, PowerShell, Python, and REST APIs. I use Gemini to assist with scripting, browser extension development, and technical documentation. [Experience and education](https://opendoorsdigital.org/about#experience)
 
-[Portfolio](https://nicholai.online) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Certification Academy](https://nicholai.online/academy) · [Endpoint Toolkit Demo](https://nicholai.online/tools/enterprise-endpoint)
+[Portfolio](https://opendoorsdigital.org/about) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Learning resources](https://opendoorsdigital.org/learn/) · [Endpoint Toolkit Demo](https://opendoorsdigital.org/toolkit/)
 
 ## Google Workspace, Vault and migration
 
