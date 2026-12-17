@@ -6,7 +6,7 @@ I have 15+ years in enterprise IT, spanning endpoint engineering, identity, migr
 
 I currently serve as Registered Agent and System Administrator at Amazing Grace Home Living, where I administer Google Workspace and Microsoft 365 alongside Active Directory and build workflows with Google Apps Script, Excel VBA, PowerShell, Python, and REST APIs. I use Gemini to assist with scripting, browser extension development, and technical documentation. [Experience and education](https://opendoorsdigital.org/about#experience)
 
-[Portfolio](https://opendoorsdigital.org/about) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Learning resources](https://opendoorsdigital.org/learn/) · [Endpoint Toolkit Demo](https://opendoorsdigital.org/toolkit/)
+[Portfolio](https://opendoorsdigital.org/profile) · [LinkedIn](https://www.linkedin.com/in/nicholaimadias/) · [Learning resources](https://opendoorsdigital.org/learn/) · [Endpoint Toolkit Demo](https://opendoorsdigital.org/toolkit/)
 
 ## Google Workspace, Vault and migration
 
@@ -19,7 +19,6 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 
 ## AI and automation
 
-- Use Gemini to support scripting, research, documentation, and browser extension development.
 - Build workflow automation with Google Apps Script, PowerShell, Python, JavaScript, and REST APIs.
 - Develop web tools and learning resources that make technical information easier to use.
 
@@ -27,7 +26,7 @@ I currently serve as Registered Agent and System Administrator at Amazing Grace 
 
 - **Endpoint platforms:** Workspace ONE UEM, Microsoft Intune, MECM/SCCM, Windows Autopilot, Apple Business Manager.
 - **Incident response:** P1/P2 triage, root cause analysis, ServiceNow, and production support.
-- **Identity and security:** Microsoft Entra ID, Active Directory, access controls, device compliance, endpoint security, and Zero Trust principles.
+- **Identity and security:** Microsoft Entra ID, Active Directory, SSO, access controls, device compliance, endpoint security, and Zero Trust principles. Familiar with NIST CSF 2.0 and CMMC from Google contract work.
 - **Automation:** PowerShell, Python, Google Apps Script, and REST APIs for reporting, administration, and repeatable operational workflows.
 - **Web and developer systems:** Next.js, TypeScript, GitHub Actions, cloud deployment, observability, and secure integrations.
 
